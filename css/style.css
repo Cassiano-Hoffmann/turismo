@@ -450,6 +450,7 @@ span {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
 }
 
 .photo-gallery h2 {
@@ -656,6 +657,9 @@ span {
 /* Video */
 
 .video {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 100vw;
     height: auto;
     background-image: linear-gradient(rgba(6, 18, 30, 0.5), #13293D), url(../images/d1.jpg);
@@ -664,12 +668,16 @@ span {
 
 .video-container {
     display: flex;
-    justify-content: start;
-    margin-left: 7rem;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
 }
 
 .video-content {
-    margin-top: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 .video-content h2 {
@@ -677,44 +685,11 @@ span {
     color: #FFF;
 }
 
-.video-content button {
-    font-size: 3rem;
-    margin: 4rem 0;
-    padding: 2rem;
-    border-radius: 10rem;
-    width: 20rem;
-    color: #FFF;
-    background-color: #1F487E;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.5s ease;
-}
-
-.video-content button:hover {
-    background-color: #FFF;
-    color: #000;
-    box-shadow: 0 0 1rem #01ffff;
-}
-
-.video-phrase {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin: 0 8rem;
-}
-
-.video-phrase p:first-child {
-    font-size: 4rem;
+.video-content p {
+    font-size: 2rem;
     font-weight: 600;
     color: #FFF;
-    margin-bottom: 2rem;
-}
-
-.video-phrase p:nth-child(2) {
-    font-size: 3rem;
-    color: #FFF;
-    text-align: center;
+    margin-top: 3rem;
 }
 
 .video-box {
@@ -725,7 +700,6 @@ span {
 
 .video-box video {
     width: 60rem;
-    margin: 10rem 3rem 0 0;
 }
 
 /* Contato */
@@ -874,6 +848,12 @@ span {
     margin-bottom: 4rem;
 }
 
+.footer-text a {
+    color: #FFF;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
 .footer-iconTop {
     position: relative;
     left: 100rem;
@@ -928,19 +908,17 @@ span {
         height: 30rem;
         width: 45rem;
     }
-
-    .video-container {
-        margin-left: 0;
-    }
-
-    .video-content {
-        display: none;
-    }
 }
 
 @media (max-width: 1070px) {
     .footer-iconTop {
         left: 90rem;
+    }
+}
+
+@media (max-width: 1030px) {
+    .video-container {
+        flex-direction: column;
     }
 }
 
@@ -1099,14 +1077,6 @@ span {
         margin-bottom: 5rem;
     }
 
-    .video-container {
-        flex-direction: column;
-    }
-
-    .video-phrase {
-        margin-top: 5rem;
-    }
-
     .contact form .input-box input, .contact form textarea {
         display: flex;
         align-items: center;
@@ -1140,6 +1110,9 @@ span {
 }
 
 @media (max-width: 665px) {
+    .video-content h2 {
+        font-size: 4rem;
+    }
 
     .contact form .input-box input, .contact form textarea {
         display: flex;
@@ -1171,6 +1144,10 @@ span {
 
     .about-img img {
         margin-right: -3rem;
+    }
+
+    .video-box video {
+        width: 55rem;
     }
 
     .redes-sociais-box div {
@@ -1238,6 +1215,10 @@ span {
         height: 4rem;
         font-size: 1.5rem;
         bottom: 6px;
+      }
+
+      .video-box video {
+        width: 45rem;
       }
 
     .contact form .btn {
@@ -1375,8 +1356,20 @@ span {
         margin-left: 2rem;
     }
 
-    .video-phrase i {
+    .video-content i {
         display: none;
+    }
+
+    .video-content h2 {
+        font-size: 3rem;
+    }
+
+    .video-content p {
+        font-size: 1.5rem;
+    }
+
+    .video-box video {
+        width: 35rem;
     }
 
     .contact h2 {
@@ -1390,20 +1383,6 @@ span {
 }
 
 @media (max-width: 395px) {
-
-    .video-phrase p:first-child {
-        font-size: 3rem;
-        margin-right: 3rem;
-    }
-
-    .video-phrase p:nth-child(2) {
-        font-size: 2rem;
-        margin-right: 3rem;
-    }
-
-    .video-box video {
-        width: 35rem;
-    }
 
     .contact form .btn {
         width: 25rem;
@@ -1499,16 +1478,8 @@ span {
         margin-left: 1rem;
     }
 
-    .video-phrase p:first-child {
-        font-size: 2.5rem;
-    }
-
-    .video-phrase p:nth-child(2) {
-        font-size: 1.5rem;
-    }
-
     .video-box video {
-        margin-left: 1rem;
+        width: 30rem;
     }
 
     .contact h2 {
@@ -1582,12 +1553,13 @@ span {
         margin-left: -1rem;
     }
 
-    .video-phrase p:first-child {
-        font-size: 2rem;
+    .video-content p {
+        width: 30rem;
+        text-align: center;
     }
 
     .video-box video {
-        width: 30rem;
+        width: 27rem;
     }
 
     .contact {
@@ -1650,11 +1622,6 @@ span {
         margin-left: -2rem;
     }
 
-    .video-phrase p:first-child {
-        width: 20rem;
-        margin-left: 5rem;
-    }
-
     .video-box video {
         width: 25rem;
     }
@@ -1669,6 +1636,16 @@ span {
 
     .contact form .btn {
         margin-left: 12rem;
+    }
+}
+
+@media (max-width: 270px) {
+    .video-content h2 {
+        font-size: 2rem;
+    }
+
+    .video-box video {
+        width: 20rem;
     }
 }
 
@@ -1809,11 +1786,6 @@ span {
         width: 15rem;
         font-size: 1rem;
         margin-left: -3.5rem;
-    }
-
-    .video-phrase p:first-child {
-        width: 10rem;
-        text-align: center;
     }
 
     .video-box video {
