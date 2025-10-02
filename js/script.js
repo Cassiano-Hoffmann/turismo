@@ -37,14 +37,6 @@ ScrollReveal().reveal('.home-content h1', { origin: 'left' });
 
 ScrollReveal().reveal('.home-content p', { origin: 'right' });
 
-const typed = new Typed('.multiple-text', {
-    strings: ['Sofás', 'Cadeiras', 'Colchões', 'Poltronas', 'Bancos de carro' ],
-    typeSpeed: 100,
-    backSpeed: 100,
-    backDelay: 1000,
-    loop: true
-});
-
 AOS.init()
 
 let currentSlide = 0;
